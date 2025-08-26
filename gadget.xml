@@ -1,0 +1,23 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<gadget>
+  <name>10. Netstats</name>
+  <namespace>10. Netstats</namespace>
+  <version>1.2</version>
+  <author name="gersma">
+    <info url="http://gersma.deviantart.com/" text="my gallery" />
+    <logo src="logo.png" />
+  </author>
+  <copyright>© 2010</copyright>
+  <description>Shows your download and upload speeds in txt format.</description>
+  <icons>
+    <icon height="48" width="48" src="icon.png" />
+  </icons>
+  <hosts>
+    <host name="sidebar">
+      <base type="HTML" apiVersion="1.0.0" src="gadget.html" />
+      <permissions>full</permissions>
+      <platform minPlatformVersion="1.0" />
+      <defaultImage src="drag.png" />
+    </host>
+  </hosts>
+</gadget>
